@@ -82,6 +82,13 @@ chained-prompt command).
 | 067 | Ship the `qa-rules` skill in the Claude Code plugin | P2 | S | 022, 047, 060 | IN REVIEW (branch `feat/plugin-ships-qa-rules`) |
 | 068 | The `qa-static-analysis` skill: triage what a static analysis tool reports | P3 | S | 037, 038, 040, 047 | DONE (PR #22, released in 4.5.0; evals run 2026-10-31 on SWARE: the skill is found, 3 of 3 in plain words, but the plugin scored 1.00 without it, so they show no gain; see the plan's note) |
 | 069 | `update` finishes a pre-manifest install in one run, and its closing note names the right command | P2 | M | 009-013, 016, 033, 066 | IN REVIEW (branch `fix/update-pre-manifest-install`; 148 conformance runs and 62 lifecycle tests green locally; PowerShell suites run only in CI) |
+| 071 | Every WCAG 2.2 A and AA criterion is named, and no audit claims conformance on a partial list | P1 | M | 021, 038, 042, 055, 056 | NOT STARTED (planned 2026-12-01, 35 of 55 criteria named nowhere, decisions D1-D2 open) |
+| 072 | The `qa-perf` skill: plan performance tests and read their results honestly | P2 | M | 037, 038, 047, 056, 068 | NOT STARTED (planned 2026-12-01, decisions D1-D3 open, D3 is whether to ship on the coverage gap alone) |
+| 073 | Playwright groundwork: parallel-safe auth and data, controlled time, third parties stubbed, sharded CI, a stability bar for new tests | P2 | M | 036, 040, 055 | NOT STARTED (planned 2026-12-01, decisions D1-D2 open) |
+| 074 | Every claim in a QA report names its evidence, and `/qa-agentic` checks coverage, not only format | P2 | S | 024, 030, 041 | NOT STARTED (planned 2026-12-01, decision D1 open) |
+| 075 | Suite health metrics, and triage of a red run by shared cause | P3 | S | 035, 040 | NOT STARTED (planned 2026-12-01, decision D1 open) |
+| 076 | `qa-a11y` gains a screen reader protocol and keyboard patterns per component | P3 | S | 042, 071 | NOT STARTED (planned 2026-12-01, waits for 071, decision D1 open) |
+| 077 | Compatibility: a browser and device matrix chosen from real usage, and what emulation can and cannot claim | P3 | S | 073 | NOT STARTED (planned 2026-12-01, waits for 073, decision D1 open) |
 
 ¹ These SHAs changed on 2026-09-14, when an AI co-author trailer was removed
 from two commit messages before opening PR #11. File contents are unchanged.
